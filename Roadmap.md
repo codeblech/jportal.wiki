@@ -22,4 +22,5 @@ From my obsidian notes:
 - whatsapp bot for this
 - telegram bot: make the pipeline private and secure since we would be asking username and password from users. How to securely transport and store them so that even we can't see them.
 - add more themes using https://tweakcn.com/#examples. maybe this will require rewriting some components to use shadcn.
+- theme visualizer in theme switcher like https://coolors.co/visualizer/780000-c1121f-fdf0d5-003049-669bbc
 - gojiit
