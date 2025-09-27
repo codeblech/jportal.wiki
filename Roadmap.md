@@ -21,4 +21,5 @@ From my obsidian notes:
 - add a *play* button on the grades chart. enabling that button would allow user to move the cgpa and sgpa points up/down. the graph should be reactive and update in real time 
 - whatsapp bot for this
 - telegram bot: make the pipeline private and secure since we would be asking username and password from users. How to securely transport and store them so that even we can't see them.
+- add more themes using https://tweakcn.com/#examples. maybe this will require rewriting some components to use shadcn.
 - gojiit
